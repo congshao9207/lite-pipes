@@ -1,0 +1,38 @@
+{
+    "reqNo":"Q536224356318216192",
+    "stepReqNo":"S536224356372742144",
+    "productCode":"09004",
+    "queryData":[
+        {
+            "id":15108,
+            "parentId":0,
+            "name":"赵平",
+            "idno":"430221196607296814",
+            "phone":"15921665780 ",
+            "userType":"PERSONAL",
+            "authorStatus":"AUTHORIZED",
+            "fundratio":0,
+            "applyAmo":0,
+            "relation":"MAIN",
+            "cusNo":"用户编号",
+            "surveyNo":"SUR731585227877707776"
+        },
+        {
+            "id":15109,
+            "parentId":0,
+            "name":"叶丹丹",
+            "idno":"342622198212118180",
+            "phone":"13816716288",
+            "userType":"PERSONAL",
+            "authorStatus":"AUTHORIZED",
+            "fundratio":0.475,
+            "applyAmo":0,
+            "relation":"SPOUSE",
+            "cusNo":"用户编号",
+            "surveyNo":"调查问卷编号"
+        }
+    ],
+    "industry":"CT001",
+    "renewLoans":false,
+    "versionNo":"1.0"
+}

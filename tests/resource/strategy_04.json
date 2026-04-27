@@ -1,0 +1,77 @@
+{
+    "strategyParam": {
+        "reqNo": "Q1005152067986321408",
+        "stepReqNo": "S1005152067986321408",
+        "productCode": "10001",
+        "bizProductCode": "09008",
+        "queryData": [
+            {
+                "id": 1283,
+                "parentId": 0,
+                "cusNo": "CS2023091800000003",
+                "surveyNo": "SUR1005095116464123904",
+                "name": "徐卫华",
+                "idno": "321023197412286810",
+                "phone": "18066017079",
+                "userType": "PERSONAL",
+                "authorStatus": "AUTHORIZED",
+                "mainBusiness": 0,
+                "applyAmo": 100000.0,
+                "baseType": "U_PERSONAL",
+                "relation": "MAIN",
+                "bizType": [
+                    "00001"
+                ],
+                "isGrt": 0,
+                "sortNo": 0
+            },
+            {
+                "id": 1287,
+                "parentId": 1283,
+                "cusNo": "CS2023091900000002",
+                "surveyNo": "SUR1005095116464123904",
+                "name": "上海富势实业有限责任公司",
+                "idno": "913101135500046200",
+                "userType": "COMPANY",
+                "authorStatus": "AUTHORIZED",
+                "mainBusiness": 1,
+                "applyAmo": 100000.0,
+                "baseType": "U_COM_OTHER",
+                "relation": "CONTROLLER",
+                "bizType": [
+                    "00001"
+                ],
+                "isGrt": 0,
+                "sortNo": 1
+            },
+            {
+                "id": 1287,
+                "parentId": 0,
+                "cusNo": "CS2023091900000002",
+                "surveyNo": "SUR1005095116464123904",
+                "name": "上海富势实业有限责任公司",
+                "idno": "913101135500046200",
+                "userType": "COMPANY",
+                "authorStatus": "AUTHORIZED",
+                "mainBusiness": 0,
+                "applyAmo": 100000.0,
+                "baseType": "G_COMPANY",
+                "relation": "GUARANTOR",
+                "bizType": [
+                    "00001"
+                ],
+                "isGrt": 0,
+                "surveyType": "T0",
+                "guarantorRelEnum": "M2",
+                "sortNo": 4
+            }
+        ],
+        "renewLoans": false,
+        "versionNo": "1.0",
+        "quotaCalType": "SUBMIT",
+        "operaNo": "IQP2024070100000002",
+        "loanCreateDate": "2024-07-01",
+        "term": "12"
+    },
+    "strategyResult": null
+}
